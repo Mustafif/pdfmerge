@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #1e1e2e, #2c2c3f);
+    color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #2b2b3c;
+    border-radius: 16px;
+    padding: 30px;
+    width: 480px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    color: #8bd5ff;
+    margin-bottom: 20px;
+}
+
+.upload-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upload-btn,
+.clear-btn {
+    background: #8bd5ff;
+    color: #1e1e2e;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.clear-btn {
+    background: #ff7575;
+    color: white;
+}
+
+.upload-btn:hover {
+    background: #a7e3ff;
+}
+.clear-btn:hover {
+    background: #ff9696;
+}
+
+.file-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.file-card {
+    background: #3a3a4e;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: grab;
+    transition: background 0.2s;
+}
+
+.file-card:hover {
+    background: #50506e;
+}
+
+.output-group {
+    margin: 15px 0;
+    text-align: left;
+}
+
+.output-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #8bd5ff;
+    font-weight: 600;
+}
+
+.output-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #8bd5ff;
+    background: #1e1e2e;
+    color: #fff;
+    font-size: 1em;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.output-group input:focus {
+    outline: none;
+    border-color: #00d084;
+}
+
+.merge-btn {
+    background: #00d084;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    color: #1e1e2e;
+    font-weight: bold;
+    font-size: 1.05em;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.merge-btn:hover {
+    background: #00e699;
+}

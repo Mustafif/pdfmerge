@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>PDF Merger</title>
+        <link rel="stylesheet" href="/static/style.css" />
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+    </head>
+    <body>
+        <div class="container">
+            <h1>✨ PDF Merger</h1>
+
+            <form id="mergeForm" method="POST" enctype="multipart/form-data">
+                <div class="upload-area">
+                    <label class="upload-btn">
+                        Select PDFs
+                        <input
+                            type="file"
+                            id="pdfFiles"
+                            name="pdfs[]"
+                            multiple
+                            accept="application/pdf"
+                            hidden
+                        />
+                    </label>
+                    <button type="button" id="clearBtn" class="clear-btn">
+                        Clear
+                    </button>
+                </div>
+
+                <ul id="fileList" class="file-list"></ul>
+
+                <div class="output-group">
+                    <label>Output filename:</label>
+                    <input
+                        type="text"
+                        name="output_name"
+                        id="outputName"
+                        value="merged.pdf"
+                    />
+                </div>
+
+                <button type="submit" class="merge-btn">Merge PDFs</button>
+            </form>
+        </div>
+
+        <script src="/static/script.js"></script>
+    </body>
+</html>
