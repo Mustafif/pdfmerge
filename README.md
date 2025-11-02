@@ -7,6 +7,6 @@ Simply install the required dependencies:
 pip install flask pypdf2
 ```
 
-Then you can run `python app.py` to run the app, and visit #[localhost:5000]("http://localhost:5000")
+Then you can run `python app.py` to run the app, and visit [localhost:5000]("https://localhost:5000")
 
 This project is licensed under the MIT License
